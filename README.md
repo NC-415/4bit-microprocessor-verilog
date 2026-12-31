@@ -53,3 +53,8 @@ Automates `xvlog` → `xelab` → `xsim` in batch mode and parses `sim/sim.log` 
 1. Load Xilinx Vivado CLI tools into your terminal:
    ```cmd
    call <VIVADO_PATH>\settings64.bat
+2. Run the automated regression script:
+   ```cmd
+   python scripts/run_regression.py
+## Reference
+## M. M. Mano and M. D. Ciletti, Digital Design: With an Introduction to the Verilog HDL, 5th ed. Upper Saddle River, NJ, USA: Pearson, 2013. (RTL Datapath/Control ## Unit partitioning and ASMD design methodology, Chapter 8).
