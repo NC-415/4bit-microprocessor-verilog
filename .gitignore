@@ -1,0 +1,16 @@
+# Vivado Project & Build Artifacts
+cpu_4bit_vivado/
+*.jou
+*.log
+*.pb
+*.str
+*.wdb
+*.xpr
+.Xil/
+
+# Regression Simulation Directory
+sim/
+
+# Python Cache
+__pycache__/
+*.pyc
